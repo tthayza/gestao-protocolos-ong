@@ -1,4 +1,4 @@
-# Gestão em ONGs 🐾
+# Gestão para ONGs 🐾
 
 Uma aplicação web moderna, responsiva e focada na gestão diária de tarefas e cuidados com pets, desenvolvida para ajudar Protetores Independentes e Organizações Não Governamentais (ONGs).
 
